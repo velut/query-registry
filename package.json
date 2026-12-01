@@ -67,7 +67,7 @@
     "@types/validate-npm-package-name": "^4.0.2",
     "@vitest/coverage-v8": "^5.1.0",
     "fflate": "^0.8.3",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2007",
     "typescript": "^6.0.2",
